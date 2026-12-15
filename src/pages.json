@@ -1,0 +1,98 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/memories/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/pet/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/together/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/feed/index",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#f7f8fa"
+      }
+    },
+    {
+      "path": "pages/wishes/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/anniversaries/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    },
+    {
+      "path": "pages/answers/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#fafbfd"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "我们的时光机",
+    "backgroundColor": "#f7f8fa"
+  },
+  "tabBar": {
+    "color": "#929dad",
+    "selectedColor": "#3162ed",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "小窝",
+        "iconPath": "static/icons/house.png",
+        "selectedIconPath": "static/icons/house-active.png"
+      },
+      {
+        "pagePath": "pages/feed/index",
+        "text": "时光",
+        "iconPath": "static/icons/history.png",
+        "selectedIconPath": "static/icons/history-active.png"
+      },
+      {
+        "pagePath": "pages/pet/index",
+        "text": "宠物",
+        "iconPath": "static/icons/paw-print.png",
+        "selectedIconPath": "static/icons/paw-print-active.png"
+      },
+      {
+        "pagePath": "pages/together/index",
+        "text": "一起",
+        "iconPath": "static/icons/heart-handshake.png",
+        "selectedIconPath": "static/icons/heart-handshake-active.png"
+      }
+    ]
+  }
+}

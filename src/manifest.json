@@ -1,0 +1,28 @@
+{
+  "name": "我们的时光机",
+  "appid": "",
+  "versionName": "0.1.1",
+  "versionCode": "11",
+  "description": "属于两个人的照片与日常",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于在发布动态时选择附近的地点"
+      }
+    },
+    "requiredPrivateInfos": ["chooseLocation"],
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

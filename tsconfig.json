@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", "module": "ESNext", "moduleResolution": "Bundler",
+    "strict": true, "noEmit": true, "esModuleInterop": true,
+    "resolveJsonModule": true, "skipLibCheck": true,
+    "lib": ["ESNext", "DOM"], "types": ["@dcloudio/types", "miniprogram-api-typings", "vite/client"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue", "src/**/*.d.ts"]
+}
